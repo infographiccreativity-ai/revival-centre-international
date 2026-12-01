@@ -1,0 +1,15 @@
+RCI HOMEPAGE V3 — ASSET REGISTER
+
+Included:
+- public/images/rci-wordmark.jpg — RCI wordmark from the supplied project ZIP.
+- public/images/rci-leadership-hero.webp — supplied leadership hero banner.
+- public/images/gallery/rci-moment-01.webp through rci-moment-20.webp — 20 church worship, prayer, preaching and fellowship photos recovered from earlier uploads and converted to web-optimised WebP.
+
+Excluded:
+- Browser screenshots and VS Code/terminal screenshots.
+- Tiny 206px square thumbnail copies.
+- Old mockup screenshots and unrelated design previews.
+
+The site uses the 20 church photos in the Life at RCI gallery and selected images in the About, Messages, Events and closing call-to-action sections.
+
+Before public launch, verify the Sunday service time, address, phone number, email, social media URLs and online giving destination. The current homepage preserves the contact details from the supplied source project; no payment gateway has been configured.
